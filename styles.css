@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: hsl(218, 23%, 16%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Manrope';
+}
+section{
+    width: 40%;
+}
+#advice-container {
+    width: 100%;
+    height: auto;
+    background-color: hsl(217, 19%, 24%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 30px 30px 60px 30px;
+    border-radius: 15px;
+    position: relative;
+}
+#advice-number {
+    color : hsl(150, 100%, 66%);
+    letter-spacing: 2px;
+}
+#advice{
+    font-size: 28px;
+    text-align: center;
+    color: hsl(217, 19%, 38%);
+    }
+button{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) ;
+    bottom: -30px;
+    padding: 20px;
+    background-color:hsl(150, 100%, 66%);
+    border-radius: 50%;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 20px hsl(150, 100%, 66%);
+}
+@media (max-width:768px) {
+    section{
+        width: 90%;
+    } 
+}
